@@ -14,7 +14,11 @@ LIC_FILES_CHKSUM = ""
 
 # No information for SRC_URI yet (only an external source tree was specified)
 SRC_URI = ""
-inherit pkgconfig
+inherit pkgconfig update-rc.d
+
+INITSCRIPT_PACKAGES = "${PN}"
+INITSCRIPT_NAME = "esme-gpio26-toggle"
+
 DEPENDS = "libgpiod (< 2.0)"
 
 # NOTE: this is a Makefile-only piece of software, so we cannot generate much of the
